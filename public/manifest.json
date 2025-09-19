@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjkxNTIsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMmVmNzkwRGQ3OTkzQTM1ZkQ4NDdDMDUzRURkQUU5NDBEMDU1NTk2In0",
+    "payload": "eyJkb21haW4iOiJjcnlwdG9xdWVzdC5hcHAifQ",
+    "signature": "MHgxMGQwZGU4ZGYwZDUwZTdmMGIxN2YxMTU2NDI1MjRmZTY0MTUyZGU4ZGU1MWU0MThiYjU4ZjVmZmQxYjRjNDBiNGVlZTRhNDcwNmVmNjhlMzQ0ZGQ5MDBkYmQyMmNlMmVlZGY5ZGQ0N2JlNWRmNzMwYzUxNjE4OWVjZDJjY2Y0MDFj"
+  },
+  "frame": {
+    "version": "vNext",
+    "name": "CryptoQuest Daily",
+    "homeUrl": "https://cryptoquest.app",
+    "iconUrl": "https://cryptoquest.app/icon-192x192.png",
+    "splashImageUrl": "https://cryptoquest.app/splash.png",
+    "splashBackgroundColor": "#1e1b4b",
+    "webhookUrl": "https://cryptoquest.app/api/webhook",
+    "subtitle": "Daily crypto discovery and rewards",
+    "description": "A Base Wallet MiniApp that provides users with daily, crypto-themed scavenger hunt challenges to earn token prizes.",
+    "screenshotUrls": [
+      "https://cryptoquest.app/screenshot1.png",
+      "https://cryptoquest.app/screenshot2.png",
+      "https://cryptoquest.app/screenshot3.png"
+    ],
+    "primaryCategory": "social",
+    "tags": ["crypto", "scavenger-hunt", "rewards", "daily", "base", "defi"],
+    "heroImageUrl": "https://cryptoquest.app/hero.png",
+    "tagline": "Your daily dose of crypto discovery and token rewards",
+    "ogTitle": "CryptoQuest Daily - Crypto Scavenger Hunt",
+    "ogDescription": "Join the daily crypto scavenger hunt and earn token rewards! Discover DeFi, NFTs, and more while building your crypto knowledge.",
+    "ogImageUrl": "https://cryptoquest.app/og-image.png"
+  }
+}
