@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "CryptoQuest Daily",
+    "subtitle": "Built with Zara",
+    "description": "CryptoQuest Daily is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://8a201bc60bfa473a8400ff9c35e3e99d-1gd7.vercel.app",
+    "splashImageUrl": "https://8a201bc60bfa473a8400ff9c35e3e99d-1gd7.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://8a201bc60bfa473a8400ff9c35e3e99d-1gd7.vercel.app/image.png",
+    "tagline": "CryptoQuest Daily",
+    "screenshotUrls": [
+      "https://8a201bc60bfa473a8400ff9c35e3e99d-1gd7.vercel.app/screenshot.png",
+      "https://8a201bc60bfa473a8400ff9c35e3e99d-1gd7.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://8a201bc60bfa473a8400ff9c35e3e99d-1gd7.vercel.app/api/webhook"
+  }
+}

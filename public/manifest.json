@@ -20,7 +20,14 @@
       "https://cryptoquest.app/screenshot3.png"
     ],
     "primaryCategory": "social",
-    "tags": ["crypto", "scavenger-hunt", "rewards", "daily", "base", "defi"],
+    "tags": [
+      "crypto",
+      "scavenger-hunt",
+      "rewards",
+      "daily",
+      "base",
+      "defi"
+    ],
     "heroImageUrl": "https://cryptoquest.app/hero.png",
     "tagline": "Your daily dose of crypto discovery and token rewards",
     "ogTitle": "CryptoQuest Daily - Crypto Scavenger Hunt",
